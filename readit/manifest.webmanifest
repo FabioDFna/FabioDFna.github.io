@@ -1,0 +1,38 @@
+{
+  "background_color": "#f7f0e1",
+  "description": "10 pagine al giorno per tutto il 2027: libri, fumetti, manga ed ebook, con obiettivi, traguardi e statistiche. Dati solo sul telefono.",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "it",
+  "name": "Readit — 10 pagine al giorno",
+  "orientation": "portrait",
+  "scope": ".",
+  "short_name": "Readit",
+  "start_url": ".",
+  "theme_color": "#f7f0e1"
+}
